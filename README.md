@@ -1,5 +1,7 @@
 # Notepad RCE via Command Injection
 
+> Research notes on a reported Windows Notepad Markdown-link execution issue and its validation status.
+
 ![CVE](https://img.shields.io/badge/CVE-2026--20841-blue)
 ![CVSS](https://img.shields.io/badge/CVSS%203.1-7.8%20High-orange)
 ![CWE](https://img.shields.io/badge/CWE-77-red)
