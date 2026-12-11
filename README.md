@@ -1,10 +1,32 @@
 # Notepad RCE via Command Injection
 
+<div align="center">
+
+![Language: Documentation](https://img.shields.io/badge/Language-Documentation-6B7280?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Vulnerability Research](https://img.shields.io/badge/Project-Vulnerability%20Research-5B6CFF?style=flat-square)
+
+*Research notes on a reported Windows Notepad Markdown-link execution issue and its validation status.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Vulnerability Details](#vulnerability-details)
+- [How the Vulnerability Works](#how-the-vulnerability-works)
+- [Attack Flow](#attack-flow)
+- [Affected Versions](#affected-versions)
+- [Why Is It Called Command Injection?](#why-is-it-called-command-injection)
+- [References](#references)
+- [Maintainer](#maintainer)
+
+---
+
 > Research notes on a reported Windows Notepad Markdown-link execution issue and its validation status.
 
-![CVE](https://img.shields.io/badge/CVE-2026--20841-blue)
-![CVSS](https://img.shields.io/badge/CVSS%203.1-7.8%20High-orange)
-![CWE](https://img.shields.io/badge/CWE-77-red)
 
 ## Overview
 
@@ -86,3 +108,7 @@ Unlike conventional shell command injection, this vulnerability is associated wi
 - [NIST National Vulnerability Database — CVE-2026-20841](https://nvd.nist.gov/vuln/detail/CVE-2026-20841)
 - [CERT Uganda — Windows Notepad App Remote Code Execution via Crafted Markdown File](https://www.cert.ug/windows-notepad-app-remote-code-execution-crafted-markdown-file-cve-2026-20841)
 - [MITRE — CWE-77: Command Injection](https://cwe.mitre.org/data/definitions/77.html)
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
