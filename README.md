@@ -21,12 +21,13 @@
 - [Affected Versions](#affected-versions)
 - [Why Is It Called Command Injection?](#why-is-it-called-command-injection)
 - [References](#references)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > Research notes on a reported Windows Notepad Markdown-link execution issue and its validation status.
-
 
 ## Overview
 
@@ -109,6 +110,8 @@ Unlike conventional shell command injection, this vulnerability is associated wi
 - [CERT Uganda — Windows Notepad App Remote Code Execution via Crafted Markdown File](https://www.cert.ug/windows-notepad-app-remote-code-execution-crafted-markdown-file-cve-2026-20841)
 - [MITRE — CWE-77: Command Injection](https://cwe.mitre.org/data/definitions/77.html)
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
